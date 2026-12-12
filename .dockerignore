@@ -1,0 +1,18 @@
+# Keep the build context small; Hugo regenerates everything inside the image.
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+public/
+resources/
+.hugo_build.lock
+node_modules/
+**/.DS_Store
+
+# Theme extras that are not needed to build this site
+themes/*/.git
+themes/*/exampleSite/
+themes/*/images/
+themes/*/netlify.toml
