@@ -5,7 +5,7 @@
 # ---------------------------------------------------------------------------
 # Official Hugo image: includes Dart Sass (needed for the theme's SCSS) and git.
 # Keep this in step with the Hugo version used locally.
-ARG HUGO_VERSION=0.171.1
+ARG HUGO_VERSION=0.172.3
 ARG NGINX_VERSION=1.30
 
 FROM ghcr.io/gohugoio/hugo:v${HUGO_VERSION} AS builder

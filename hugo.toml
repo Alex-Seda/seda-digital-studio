@@ -1,7 +1,7 @@
 baseURL = "/"
 themesDir = "themes"
 theme = "hugo-serif-theme"
-languageCode = "en-us"
+locale = "en-us"
 title = "Seda Digital Studio"
 
 [params]
