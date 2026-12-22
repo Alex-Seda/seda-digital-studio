@@ -47,7 +47,8 @@
 .work-intro,
 .work-process,
 .work-system,
-.work-outcome {
+.work-outcome,
+.work-studio {
   padding: 145px 0;
   border-bottom: 1px solid $line;
 }
@@ -291,6 +292,16 @@
   }
 }
 
+// ---- Studio projects (Mobile Faith) ------------------------------------
+// The card reuses the homepage flagship styles (sections/_case-study.scss).
+.studio-case {
+  margin-bottom: 0;
+}
+
+.studio-case-link {
+  margin-top: 32px;
+}
+
 @media (max-width: $bp-mobile) {
   .work-hero {
     min-height: 620px;
@@ -304,7 +315,8 @@
   .work-intro,
   .work-process,
   .work-system,
-  .work-outcome {
+  .work-outcome,
+  .work-studio {
     padding: 90px 0;
   }
 
