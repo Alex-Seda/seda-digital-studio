@@ -19,7 +19,9 @@ title = "Seda Digital Studio"
     white_offset = "#1A1830"
     grey = "#9C97B8"
   [params.seo]
-    meta_og_image = ""
+    # Absolute on purpose: the Docker build uses baseURL "/", and link previews
+    # (iMessage, Slack, LinkedIn) ignore relative image URLs.
+    meta_og_image = "https://sedadigitalstudio.com/images/og-image.png"
   [params.footer]
     copyright_text = "© 2026 Seda Digital Studio"
 
