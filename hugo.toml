@@ -42,3 +42,7 @@ title = "Seda Digital Studio"
     name = "About"
     url = "/about/"
     weight = 4
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact/"
+    weight = 5

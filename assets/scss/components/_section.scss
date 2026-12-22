@@ -1,33 +1,114 @@
-// Layout shared by the main content sections: vertical spacing and headings.
-// Used by services, case study (.work-section), principles and contact.
+// Page building blocks shared by every page:
+// sections, section headings, two-column splits, chips.
 
-// Top/bottom spacing and divider line
-.services-section,
-.work-section,
-.principles-section {
-  padding: 145px 0;
+// ---- Sections --------------------------------------------------------
+.section {
+  padding: $section-y 0;
+}
+
+// Slightly lifted background, to separate neighbouring sections
+.section-alt {
+  background: $ink-raised;
+  border-top: 1px solid $line;
   border-bottom: 1px solid $line;
 }
 
-// Heading block (eyebrow + h2 + intro) at the top of a section
-.section-heading {
-  max-width: 720px;
+// ---- Section heading: eyebrow + h2 + optional lede ------------------
+.section-head {
+  max-width: 680px;
+  margin-bottom: 56px;
 }
 
-// Big h2 style shared by services, principles and contact
-.section-heading h2,
-.principles-section h2,
-.contact-section h2 {
-  font-size: clamp(2.8rem, 5vw, 5.1rem);
-  letter-spacing: -.08em;
-  line-height: .94;
-  margin-bottom: 28px;
+.section-head h2 {
+  margin-bottom: 0;
+}
+
+.section-head .lede {
+  margin: 20px 0 0;
+}
+
+// Heading on the left, a link on the right
+.section-head-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 32px;
+  max-width: none;
+}
+
+.section-head-row > div {
+  max-width: 780px;
+}
+
+.section-head-row .text-link {
+  flex-shrink: 0;
+  margin-bottom: 6px;
+}
+
+// ---- Two columns: heading on the left, copy on the right ------------
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  gap: 80px;
+  align-items: start;
+}
+
+.split h2 {
+  margin-bottom: 0;
+}
+
+// Copy placed under a heading in the same column
+.split h2 + .prose {
+  margin-top: 24px;
+}
+
+.split + * {
+  margin-top: 64px;
+}
+
+// ---- Chips: quiet tags -------------------------------------------------
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.chips li,
+.chips span {
+  padding: 6px 12px;
+  border: 1px solid $line;
+  border-radius: 999px;
+  color: $muted;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@media (max-width: $bp-tablet) {
+  .split {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
 }
 
 @media (max-width: $bp-mobile) {
-  .services-section,
-  .work-section,
-  .principles-section {
-    padding: 90px 0;
+  .section {
+    padding: $section-y-mobile 0;
+  }
+
+  .section-head {
+    margin-bottom: 40px;
+  }
+
+  .section-head-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .split + * {
+    margin-top: 44px;
   }
 }

@@ -1,0 +1,24 @@
+{{/*
+  Featured project card: a visual on the left, copy on the right.
+  Used by the homepage (SLTS) and the Work page (Mobile Faith).
+  Keys: label, sublabel, pills (slice), kicker, title, body (slice of paragraphs),
+        points (slice of dicts with title + text), link, linkText.
+*/}}
+<article class="feature-card">
+  <div class="feature-visual" aria-hidden="true">
+    <div class="feature-orbit"></div>
+    <div class="feature-label">{{ .label }}<span>{{ .sublabel }}</span></div>
+    {{ with .pills }}<div class="feature-pills">{{ range . }}<span>{{ . }}</span>{{ end }}</div>{{ end }}
+  </div>
+  <div class="feature-copy">
+    <p class="eyebrow">{{ .kicker }}</p>
+    <h3>{{ .title }}</h3>
+    {{ range .body }}<p>{{ . }}</p>{{ end }}
+    {{ with .points }}
+    <ul class="feature-points">
+      {{ range . }}<li><b>{{ .title }}</b><small>{{ .text }}</small></li>{{ end }}
+    </ul>
+    {{ end }}
+    {{ with .link }}<a class="text-link" href="{{ . }}" target="_blank" rel="noopener">{{ $.linkText }} <span aria-hidden="true">↗</span></a>{{ end }}
+  </div>
+</article>

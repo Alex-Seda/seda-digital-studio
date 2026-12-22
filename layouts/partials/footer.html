@@ -1,1 +1,14 @@
-<footer class="footer"><div class="container footer-inner"><a class="brand" href="{{ .Site.Home.RelPermalink }}"><span class="brand-mark">S</span><span class="brand-name">seda<span>digital studio</span></span></a><div class="footer-note">Digital products with<br>lasting impact.</div><div class="footer-links"><a href="{{ "/contact/" | relURL }}">Email ↗</a><a href="{{ "/work/" | relURL }}">Work ↗</a><a href="{{ "/services/" | relURL }}">Services ↗</a></div></div></footer>
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <a class="brand" href="{{ .Site.Home.RelPermalink }}" aria-label="Seda Digital Studio home"><span class="brand-mark">S</span><span class="brand-name">seda<span>digital studio</span></span></a>
+      <p class="footer-note">Custom business applications, built and looked after by a small team.</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="{{ "/services/" | relURL }}">Services</a></li>
+      <li><a href="{{ "/work/" | relURL }}">Work</a></li>
+      <li><a href="{{ "/about/" | relURL }}">About</a></li>
+      <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+    </ul>
+  </div>
+</footer>

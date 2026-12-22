@@ -1,0 +1,43 @@
+// Title block at the top of the inner pages (Services, Work, About, Contact, 404).
+
+.page-hero {
+  padding: 176px 0 88px;
+  border-bottom: 1px solid $line;
+  background: radial-gradient(ellipse at 85% 0%, rgba($accent, .16), transparent 55%);
+}
+
+.page-hero-inner {
+  max-width: 860px;
+}
+
+.page-hero h1 {
+  margin-bottom: 20px;
+}
+
+// Second line of the title always starts on its own line
+.page-hero h1 span {
+  display: block;
+}
+
+.page-hero .lede {
+  margin-bottom: 0;
+}
+
+// Row of small details under the lede (Work page)
+.page-hero .chips {
+  margin-top: 28px;
+}
+
+.page-hero .chips a {
+  color: $accent-soft;
+}
+
+.page-hero .chips a:hover {
+  color: $paper;
+}
+
+@media (max-width: $bp-mobile) {
+  .page-hero {
+    padding: 128px 0 56px;
+  }
+}

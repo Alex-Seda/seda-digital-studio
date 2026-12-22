@@ -3,11 +3,9 @@
 {{ define "main" }}
 <main>
   {{ partial "home/hero.html" . }}
-  {{ partial "home/trust-strip.html" . }}
   {{ partial "home/services.html" . }}
   {{ partial "home/case-study.html" . }}
-  {{ partial "home/hosting.html" . }}
   {{ partial "home/principles.html" . }}
-  {{ partial "home/contact.html" . }}
+  {{ partial "cta.html" (dict "title" "Let's make it <span>work better.</span>") }}
 </main>
 {{ end }}

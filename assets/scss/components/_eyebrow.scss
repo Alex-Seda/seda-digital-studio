@@ -1,20 +1,16 @@
-// The small uppercase label that sits above section headings.
+// The small uppercase label that sits above headings.
 
 .eyebrow {
-  color: $accent;
-  margin: 10px 0 26px;
-  font: 500 10px $mono;
-  letter-spacing: .13em;
+  margin: 0 0 16px;
+  color: $accent-soft;
+  font: 500 12px $mono;
+  letter-spacing: .12em;
   text-transform: uppercase;
 }
 
-// Glowing dot next to the hero eyebrow
-.status-dot {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  background: $accent;
-  border-radius: 50%;
-  margin-right: 9px;
-  box-shadow: 0 0 0 4px rgba($accent, .14);
+// Small mono line for details such as location or response time
+.meta {
+  color: $muted;
+  font: 13px $mono;
+  letter-spacing: .02em;
 }

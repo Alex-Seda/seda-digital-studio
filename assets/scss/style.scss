@@ -1,34 +1,29 @@
 // Entry point: imports only, no styles here.
 // ORDER MATTERS: when two rules tie, the one imported later wins.
-// (e.g. sections/not-found must come after sections/contact.)
 
-// 1. Tokens, global defaults, shared components
+// 1. Tokens and global defaults
 @import 'base/tokens';
 @import 'base/base';
 
 // The mobile menu markup uses the theme's hamburger component.
-$primary: $accent; // Assign the theme's primary color to our custom accent color
+$primary: $accent;
 @import '../../themes/hugo-serif-theme/assets/scss/libraries/hamburgers/hamburgers';
 
+// 2. Shared building blocks
 @import 'components/buttons';
 @import 'components/eyebrow';
 @import 'components/section';
+@import 'components/cards';
+@import 'components/page-hero';
+@import 'components/feature-card';
 
-// 2. Header
+// 3. Header and footer
 @import 'layout/header';
+@import 'layout/footer';
 
-// 3. Page sections, top to bottom
+// 4. Page-specific pieces
 @import 'sections/hero';
-@import 'sections/trust-strip';
-@import 'sections/services';
-@import 'sections/services-page';
-@import 'sections/case-study';
-@import 'sections/principles';
-@import 'sections/contact';
-@import 'sections/contact-page';
 @import 'sections/about';
 @import 'sections/work';
+@import 'sections/contact-page';
 @import 'sections/not-found';
-
-// 4. Footer
-@import 'layout/footer';

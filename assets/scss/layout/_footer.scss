@@ -1,64 +1,65 @@
-// Footer (links + note) and the thin copyright bar underneath it.
+// Footer (brand, note, links) and the thin copyright bar underneath it.
 
 .footer {
-  background: $ink;
-  padding: 50px 0;
+  padding: 56px 0 40px;
+  border-top: 1px solid $line;
 }
 
 .footer-inner {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  align-items: start;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
 }
 
 .footer-note {
+  max-width: 280px;
+  margin-top: 16px;
   color: $muted;
-  font-size: 14px;
-  line-height: 1.4;
+  font-size: $small;
 }
 
 .footer-links {
-  justify-self: end;
   display: flex;
-  gap: 23px;
-  font: 10px $mono;
-  text-transform: uppercase;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: $small;
+}
+
+.footer-links a {
   color: $muted;
+  transition: color .2s ease;
 }
 
 .footer-links a:hover {
-  color: $accent;
+  color: $paper;
 }
 
-// Copyright bar (© / tagline / location)
+// Copyright bar
 .sub-footer {
-  border-top: 1px solid $line;
-  background: $ink;
-  color: $muted;
-  padding: 18px 0;
+  padding: 22px 0 28px;
 }
 
 .sub-footer-inner {
   display: flex;
   justify-content: space-between;
-  font: 9px $mono;
-  text-transform: uppercase;
-  letter-spacing: .05em;
+  gap: 12px;
+  padding-top: 22px;
+  border-top: 1px solid $line;
+  color: $muted;
+  font-size: 13px;
 }
 
 @media (max-width: $bp-mobile) {
-  .footer-inner {
-    grid-template-columns: 1fr;
-    gap: 27px;
-  }
-
-  .footer-links {
-    justify-self: start;
-    flex-wrap: wrap;
-  }
-
+  .footer-inner,
   .sub-footer-inner {
     flex-direction: column;
-    gap: 9px;
+  }
+
+  .footer-inner {
+    gap: 28px;
   }
 }

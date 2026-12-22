@@ -1,0 +1,198 @@
+// Cards, numbered steps, and the panel used for closing calls to action.
+
+// ---- Card grid ---------------------------------------------------------
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card-grid-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card {
+  padding: 32px;
+  border: 1px solid $line;
+  border-radius: $radius;
+  background: $card;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin: 0;
+  color: $muted;
+  font-size: $small;
+  line-height: 1.65;
+}
+
+// Small tinted square holding a glyph
+.card-icon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  background: rgba($accent, .14);
+  color: $accent-soft;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+// "01" label at the top of a card
+.card-number {
+  display: block;
+  margin-bottom: 20px;
+  color: $accent-soft;
+  font: 500 13px $mono;
+}
+
+// ---- Wide card with text and a link side by side -------------------
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  margin-top: 20px;
+  padding: 28px 32px;
+  border: 1px solid $line;
+  border-radius: $radius;
+}
+
+.card-row h3 {
+  margin-bottom: 6px;
+}
+
+.card-row p {
+  max-width: 640px;
+  margin: 0;
+  color: $muted;
+  font-size: $small;
+}
+
+.card-row .text-link {
+  flex-shrink: 0;
+}
+
+// ---- Numbered steps ----------------------------------------------------
+.steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid $line;
+}
+
+.steps li {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 16px;
+  padding: 28px 0;
+  border-bottom: 1px solid $line;
+}
+
+.step-number {
+  color: $accent-soft;
+  font: 500 13px $mono;
+  padding-top: 5px;
+}
+
+.steps h3 {
+  margin-bottom: 8px;
+}
+
+.steps p:not(.step-kicker) {
+  max-width: 620px;
+  margin: 0;
+  color: $muted;
+  font-size: $small;
+  line-height: 1.65;
+}
+
+// Small mono label above a step title
+.step-kicker {
+  margin: 0 0 6px;
+  color: $muted;
+  font: 12px $mono;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+// ---- Closing call to action --------------------------------------------
+.cta-panel {
+  position: relative;
+  overflow: hidden;
+  padding: 80px 40px;
+  border: 1px solid rgba($accent, .35);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba($accent, .22), transparent 65%),
+    $card;
+  text-align: center;
+}
+
+.cta-panel h2 {
+  max-width: 640px;
+  margin: 0 auto 16px;
+}
+
+.cta-panel h2 span {
+  color: $accent-soft;
+}
+
+.cta-panel p:not(.eyebrow):not(.meta) {
+  max-width: 520px;
+  margin: 0 auto;
+  color: $muted;
+  font-size: $body;
+}
+
+.cta-panel .actions {
+  justify-content: center;
+}
+
+.cta-panel .meta {
+  margin: 28px 0 0;
+}
+
+// Two plain sections in a row would double the spacing above the panel
+.section:not(.section-alt) + .section-cta {
+  padding-top: 0;
+}
+
+@media (max-width: $bp-tablet) {
+  .card-grid,
+  .card-grid-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .card {
+    padding: 26px;
+  }
+
+  .card-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 24px;
+  }
+
+  .steps li {
+    grid-template-columns: 1fr;
+    gap: 6px;
+    padding: 24px 0;
+  }
+
+  .step-number {
+    padding-top: 0;
+  }
+
+  .cta-panel {
+    padding: 56px 24px;
+  }
+}
