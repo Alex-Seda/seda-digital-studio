@@ -1,5 +1,5 @@
 ---
-title: 'Turn your process into an advantage.'
+title: 'Get your team out of the busywork.'
 meta_title: 'Seda Digital Studio — Custom business applications.'
-description: "Seda Digital Studio builds custom business applications around the real processes of your organization."
+description: "Custom business applications that replace spreadsheets, paper forms, and copy-and-paste, so your team can get back to the work that matters."
 ---

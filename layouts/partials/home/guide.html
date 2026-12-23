@@ -1,0 +1,30 @@
+<section class="section section-alt" id="guide">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">You're not in this alone</p>
+      <h2>We know how messy <span>real work can get.</span></h2>
+      <div class="prose">
+        <p>Forms, handoffs, and exceptions pile up in every organization, and off-the-shelf tools rarely fit them. We listen first, then build around the way your team already works.</p>
+      </div>
+      <div class="actions">
+        <a class="text-link" href="{{ "/about/" | relURL }}">Meet Roberto and Alex <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+    <ul class="guide-list">
+      <li>
+        {{ with resources.Get "images/team/roberto-seda.jpg" }}<img src="{{ (.Fill "144x144 Center").RelPermalink }}" width="72" height="72" alt="Roberto Seda" loading="lazy">{{ end }}
+        <div>
+          <h3>An attorney who understands the business side</h3>
+          <p>Roberto helps you set priorities, understand risk, and turn a big idea into a practical plan.</p>
+        </div>
+      </li>
+      <li>
+        {{ with resources.Get "images/team/alex-seda.jpg" }}<img src="{{ (.Fill "144x144 Center").RelPermalink }}" width="72" height="72" alt="Alex Seda" loading="lazy">{{ end }}
+        <div>
+          <h3>A developer who builds the whole system</h3>
+          <p>Alex designs and builds your application, its integrations, and the hosting that keeps it running.</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>

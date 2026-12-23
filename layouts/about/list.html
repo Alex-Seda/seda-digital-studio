@@ -5,20 +5,20 @@
   <section class="page-hero">
     <div class="container page-hero-inner">
       <p class="eyebrow">About</p>
-      <h1>Business experience. <span>Technical innovation.</span></h1>
-      <p class="lede">Seda Digital Studio brings together professional business insight and thoughtful software development to make complex work easier to run.</p>
+      <h1>You know your business. <span>We'll help it run easier.</span></h1>
+      <p class="lede">You shouldn't need to become a software expert to fix how your work gets done. We're a two-person studio that pairs business insight with hands-on development, and we'll guide you through it.</p>
     </div>
   </section>
 
   <section class="section">
     <div class="container split">
       <div>
-        <p class="eyebrow">Why Seda</p>
-        <h2>A studio built around how work <span>really happens.</span></h2>
+        <p class="eyebrow">Why we do this</p>
+        <h2>Good people deserve <span>better tools.</span></h2>
       </div>
       <div class="prose">
-        <p>Good software starts with a clear understanding of the business it serves. We take time to learn the decisions, handoffs, and constraints behind a process before we recommend a solution.</p>
-        <p>That combination of practical business thinking and hands-on engineering helps us build digital products that are useful from day one and ready to grow with the organization behind them.</p>
+        <p>It's frustrating to be good at your work and still lose time to the tools around it. You may also have been handed software that was built without anyone asking how your team operates.</p>
+        <p>So we start by listening. We learn the decisions, handoffs, and constraints behind your process before we recommend anything, then build something useful from day one that can grow with you.</p>
       </div>
     </div>
   </section>
@@ -26,14 +26,14 @@
   <section class="section section-alt" id="team">
     <div class="container">
       <div class="section-head">
-        <p class="eyebrow">Meet the team</p>
+        <p class="eyebrow">Your guides</p>
         <h2>Two perspectives. <span>One clear direction.</span></h2>
       </div>
 
       <div class="team-grid">
         <article class="team-card">
           <div class="team-photo">
-            <img src="{{ "images/team/roberto-seda.jpg" | relURL }}" alt="Portrait of Roberto Seda" loading="lazy">
+            {{ with resources.Get "images/team/roberto-seda.jpg" }}{{ $photo := . }}{{ if gt .Width 1100 }}{{ $photo = .Resize "1100x" }}{{ end }}<img src="{{ $photo.RelPermalink }}" alt="Portrait of Roberto Seda" loading="lazy">{{ end }}
           </div>
           <div class="team-body">
             <p class="eyebrow">Business &amp; legal</p>
@@ -44,7 +44,7 @@
 
         <article class="team-card">
           <div class="team-photo">
-            <img src="{{ "images/team/alex-seda.jpg" | relURL }}" alt="Portrait of Alex Seda" loading="lazy">
+            {{ with resources.Get "images/team/alex-seda.jpg" }}{{ $photo := . }}{{ if gt .Width 1100 }}{{ $photo = .Resize "1100x" }}{{ end }}<img src="{{ $photo.RelPermalink }}" alt="Portrait of Alex Seda" loading="lazy">{{ end }}
           </div>
           <div class="team-body">
             <p class="eyebrow">Development &amp; technology</p>
@@ -56,19 +56,7 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="container split">
-      <div>
-        <p class="eyebrow">Start where you are</p>
-        <h2>You don't need it all <span>figured out.</span></h2>
-      </div>
-      <ol class="steps">
-        <li><span class="step-number">01</span><div><h3>Bring us what is not working</h3><p>You do not need a polished brief or a complete product idea before reaching out.</p></div></li>
-        <li><span class="step-number">02</span><div><h3>Talk it through</h3><p>We ask questions, understand the people and process involved, and help identify what would make the biggest difference.</p></div></li>
-        <li><span class="step-number">03</span><div><h3>Make a plan together</h3><p>Once we understand the problem, we shape a practical solution and a clear next step with you.</p></div></li>
-      </ol>
-    </div>
-  </section>
+  {{ partial "plan.html" (dict "button" false) }}
 
   {{ partial "cta.html" (dict) }}
 </main>

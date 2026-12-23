@@ -4,11 +4,11 @@
 <main>
   <section class="page-hero">
     <div class="container page-hero-inner">
-      <p class="eyebrow">Contact</p>
+      <p class="eyebrow">Start your project</p>
       <h1>Tell us what is <span>not working yet.</span></h1>
-      <p class="lede">You do not need a polished brief or a complete product idea. Tell us where the work feels harder than it should, and we will help make the next step clear.</p>
+      <p class="lede">Tell us where the work feels harder than it should, and we'll help you find a clear next step. You don't need a polished brief.</p>
       <div class="actions">
-        <a class="button button-primary" href="mailto:alexander.seda@outlook.com">Email us</a>
+        <a class="button button-primary" href="mailto:alexander.seda@outlook.com?subject=Our%20project&amp;body=What%20is%20not%20working%20today%3A%0A%0A%0AWho%20it%20affects%3A%0A%0A%0AWhat%20better%20would%20look%20like%3A%0A%0A">Email us about your project</a>
         <span class="meta">alexander.seda@outlook.com</span>
       </div>
     </div>
@@ -18,11 +18,15 @@
     <div class="container split">
       <div>
         <p class="eyebrow">What to bring</p>
-        <h2>Start with the <span>real problem.</span></h2>
+        <h2>Three answers <span>are plenty.</span></h2>
         <div class="prose">
-          <p>Maybe your team is managing too much by hand, important information is getting lost, or your current tools do not fit the way your organization operates.</p>
-          <p>Share whatever context is useful. We will ask questions, understand the people and process involved, and help identify what would make the biggest difference.</p>
+          <p>The email button opens a message with these questions already in it. Short, rough answers are fine.</p>
         </div>
+        <ol class="steps contact-questions">
+          <li><span class="step-number">01</span><div><h3>What's not working today?</h3><p>Too much done by hand, information getting lost, or tools that don't fit.</p></div></li>
+          <li><span class="step-number">02</span><div><h3>Who does it affect?</h3><p>The people who do the work, and anyone waiting on it.</p></div></li>
+          <li><span class="step-number">03</span><div><h3>What would better look like?</h3><p>What your team could do if this problem were gone.</p></div></li>
+        </ol>
       </div>
 
       <dl class="contact-details">
@@ -41,5 +45,7 @@
       </dl>
     </div>
   </section>
+
+  {{ partial "plan.html" (dict "alt" true "button" false) }}
 </main>
 {{ end }}

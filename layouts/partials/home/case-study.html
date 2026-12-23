@@ -1,25 +1,25 @@
-<section class="section section-alt" id="work">
+<section class="section" id="work">
   <div class="container">
     <div class="section-head section-head-row">
       <div>
-        <p class="eyebrow">Featured work</p>
-        <h2>One system. <span>Less manual work.</span></h2>
+        <p class="eyebrow">A client's story</p>
+        <h2>They came for a website. <span>They left with less manual work.</span></h2>
       </div>
-      <a class="text-link" href="{{ "/work/" | relURL }}">Read the case study <span aria-hidden="true">→</span></a>
+      <a class="text-link" href="{{ "/work/" | relURL }}">Read the full story <span aria-hidden="true">→</span></a>
     </div>
     {{ partial "feature-card.html" (dict
       "label" "SLTS"
-      "sublabel" "Django app"
+      "sublabel" "Seminar program"
       "pills" (slice "Registration" "Admin" "Reporting")
       "kicker" "Senior Living Truth Series"
-      "title" "From seminar sign-up to operational clarity."
+      "title" "From hand-run seminars to one organized system."
       "body" (slice
-        "The series needed more than a public website. Its seminar program needed a reliable way to collect registrations, keep event information organized, and show the team what was happening across sessions."
-        "We built a custom Django application with registration workflows, admin tools, reporting, and an n8n connection that moves information into the rest of the operation automatically.")
+        "The problem: every seminar meant publishing schedules, collecting attendee details, sending confirmations, and tracking attendance by hand."
+        "The change: a custom application now takes registrations, gives staff one place to run the program, and passes information to the rest of the operation automatically.")
       "points" (slice
-        (dict "title" "Custom backend logic" "text" "Built around the seminar workflow")
-        (dict "title" "n8n API + webhooks" "text" "Registration connected to automation")
-        (dict "title" "Admin + reporting" "text" "Visibility for the people running it"))
+        (dict "title" "One place to work" "text" "Events, partners, and attendees together")
+        (dict "title" "Fewer routine tasks" "text" "Registrations feed their automations")
+        (dict "title" "A clear view" "text" "Attendance and reporting for the team"))
       "link" "https://theseniorlivingtruthseries.com"
       "linkText" "Visit the series"
     ) }}

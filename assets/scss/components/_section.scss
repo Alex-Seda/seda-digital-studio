@@ -27,6 +27,13 @@
   margin: 20px 0 0;
 }
 
+// Centered heading
+.section-head-center {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
 // Heading on the left, a link on the right
 .section-head-row {
   display: flex;

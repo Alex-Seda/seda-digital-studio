@@ -1,11 +1,18 @@
 {{ define "body_classes" }}page-home{{ end }}
 
+{{/*
+  The page follows the StoryBrand order. The visitor is the hero, we are the guide:
+  what they want > the problem > the guide > what they get > the plan > proof > the stakes > the ask.
+*/}}
 {{ define "main" }}
 <main>
   {{ partial "home/hero.html" . }}
+  {{ partial "home/problem.html" . }}
+  {{ partial "home/guide.html" . }}
   {{ partial "home/services.html" . }}
+  {{ partial "plan.html" (dict "alt" true) }}
   {{ partial "home/case-study.html" . }}
-  {{ partial "home/principles.html" . }}
-  {{ partial "cta.html" (dict "title" "Let's make it <span>work better.</span>") }}
+  {{ partial "home/stakes.html" . }}
+  {{ partial "cta.html" (dict) }}
 </main>
 {{ end }}

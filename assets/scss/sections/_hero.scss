@@ -22,7 +22,7 @@
   display: block;
 }
 
-// ---- Visual: three rings around the S mark --------------------------------
+// ---- Visual: the customer's team, with the work around it --------------------------------
 .hero-visual {
   position: relative;
   aspect-ratio: 1;
@@ -64,16 +64,34 @@
   left: 50%;
   display: grid;
   place-items: center;
-  width: 22%;
+  width: 25%;
   aspect-ratio: 1;
   border-radius: 50%;
   background: $accent;
   color: $ink;
-  font-size: clamp(26px, 3vw, 36px);
+  font-size: clamp(15px, 1.5vw, 18px);
   font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
   transform: translate(-50%, -50%);
   box-shadow: 0 0 60px rgba($accent, .45);
 }
+
+.hero-tag {
+  position: absolute;
+  padding: 7px 14px;
+  border: 1px solid $line;
+  border-radius: 999px;
+  background: $card;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.hero-tag-1 { top: 9%; left: 8%; }
+.hero-tag-2 { top: 25%; right: 0; }
+.hero-tag-3 { bottom: 23%; left: 0; }
+.hero-tag-4 { right: 6%; bottom: 8%; }
 
 @media (max-width: $bp-tablet) {
   .hero-grid {

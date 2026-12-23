@@ -5,8 +5,12 @@
   <section class="page-hero">
     <div class="container page-hero-inner">
       <p class="eyebrow">Services</p>
-      <h1>Build the system <span>your work needs.</span></h1>
-      <p class="lede">We create custom applications around the real processes of your organization, then take care of the technical work required to keep them running.</p>
+      <h1>Stop working around <span>your software.</span></h1>
+      <p class="lede">You get an application built for the way your organization runs, and a team that keeps it running.</p>
+      <div class="actions">
+        <a class="button button-primary" href="{{ "/contact/" | relURL }}">Start your project</a>
+        <a class="button button-secondary" href="#plan">See how it works</a>
+      </div>
     </div>
   </section>
 
@@ -15,29 +19,29 @@
       <div class="split">
         <div>
           <p class="eyebrow">Custom applications</p>
-          <h2>Make the work fit <span>the business.</span></h2>
+          <h2>Your work is specific. <span>Your tools should be too.</span></h2>
         </div>
         <div class="prose">
-          <p>When a generic tool does not match the way your organization operates, we build the missing system. We learn the process first, then shape the application around the people, decisions, and handoffs that matter.</p>
-          <p>The result is software that gives your team a clearer way to work instead of another tool to work around.</p>
+          <p>Generic tools make your team do the adapting: extra spreadsheets, side emails, and steps only one person remembers. We learn your process first, then build around the people, decisions, and handoffs that matter.</p>
+          <p>Your team gets a clearer way to work instead of another tool to work around.</p>
         </div>
       </div>
 
       <div class="card-grid">
         <article class="card">
-          <span class="card-number">01</span>
-          <h3>Understand the workflow</h3>
-          <p>We map the current process, identify friction, and define what the application needs to make easier.</p>
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>Fewer things to chase</h3>
+          <p>Intake, approvals, and handoffs follow a clear path, so work keeps moving without constant follow-up.</p>
         </article>
         <article class="card">
-          <span class="card-number">02</span>
-          <h3>Build the right system</h3>
-          <p>We create the interfaces, data structure, automations, and integrations that support the real work.</p>
+          <div class="card-icon" aria-hidden="true">&lt;/&gt;</div>
+          <h3>Less retyping</h3>
+          <p>Automations and integrations move information between your tools, so your team enters it once.</p>
         </article>
         <article class="card">
-          <span class="card-number">03</span>
-          <h3>Give the team visibility</h3>
-          <p>Purpose-built dashboards, administration, and reporting show people what is happening and what needs attention.</p>
+          <div class="card-icon" aria-hidden="true">▦</div>
+          <h3>Fewer surprises</h3>
+          <p>Dashboards, admin screens, and reporting show your team what is happening and what needs attention.</p>
         </article>
       </div>
 
@@ -55,11 +59,11 @@
       <div class="split">
         <div>
           <p class="eyebrow">Hosting &amp; management</p>
-          <h2>Hosting is complicated. <span>Let us handle it.</span></h2>
+          <h2>You run the business. <span>We'll run the servers.</span></h2>
         </div>
         <div class="prose">
           <p>Getting an application online is only one part of hosting it. Infrastructure, deployments, security, monitoring, backups, DNS, certificates, renewals, and updates all need attention.</p>
-          <p>We handle those details for you. Your business gets a dependable application and a clear place to turn when something needs care, without having to become an infrastructure team.</p>
+          <p>Miss one and your application can go down at the worst time. We handle those details for you, so you get a dependable application and a clear place to turn when something needs care, without having to become an infrastructure team.</p>
         </div>
       </div>
 
@@ -83,6 +87,8 @@
       </div>
     </div>
   </section>
+
+  {{ partial "plan.html" (dict "button" false) }}
 
   {{ partial "cta.html" (dict) }}
 </main>

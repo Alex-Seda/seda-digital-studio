@@ -3,9 +3,9 @@
   Call with a dict; every key is optional:
     {{ partial "cta.html" (dict "eyebrow" "..." "title" "Line one <span>line two.</span>" "text" "...") }}
 */}}
-{{ $eyebrow := .eyebrow | default "Have a process worth improving?" }}
-{{ $title := .title | default "Let's make the next step <span>clear.</span>" }}
-{{ $text := .text | default "Tell us what your team is doing by hand, where information gets lost, or what you wish your current tools could do." }}
+{{ $eyebrow := .eyebrow | default "Ready when you are" }}
+{{ $title := .title | default "Turn your process <span>into an advantage.</span>" }}
+{{ $text := .text | default "Tell us what your team is still doing by hand. We'll help you find a clear next step." }}
 <section class="section section-cta">
   <div class="container">
     <div class="cta-panel">
@@ -13,7 +13,7 @@
       <h2>{{ $title | safeHTML }}</h2>
       <p>{{ $text }}</p>
       <div class="actions">
-        <a class="button button-primary" href="{{ "/contact/" | relURL }}">Start a conversation</a>
+        <a class="button button-primary" href="{{ "/contact/" | relURL }}">Start your project</a>
         <a class="text-link" href="mailto:alexander.seda@outlook.com">alexander.seda@outlook.com</a>
       </div>
       <p class="meta">Typically replies within 2 business days</p>

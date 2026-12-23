@@ -110,17 +110,25 @@
   }
 
   .header-inner {
-    gap: 12px;
+    gap: 8px;
   }
 
-  .main-menu,
-  .header-cta {
+  .main-menu {
     display: none;
   }
 
-  .hamburger {
-    display: block;
+  // The main call to action stays visible on phones
+  .header-cta {
     margin-left: auto;
+    padding: 9px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+  }
+
+  .hamburger {
+    display: flex;
+    align-items: center;
+    order: 1; // after the button
     padding: 5px;
     background: none;
     border: 0;
@@ -130,6 +138,12 @@
   .hamburger-inner:before,
   .hamburger-inner:after {
     background: $paper;
+  }
+
+  // The slider icon draws downward from its first bar, so start at the top
+  .hamburger--slider .hamburger-inner {
+    top: 0;
+    margin-top: 0;
   }
 
   // Full-screen menu that slides in from the right (.open added by JS)
@@ -168,5 +182,16 @@
 
   .main-menu-mobile .active a {
     color: $accent-soft;
+  }
+}
+
+// Very narrow phones: no room for the button beside the logo and menu
+@media (max-width: 350px) {
+  .header-cta {
+    display: none;
+  }
+
+  .hamburger {
+    margin-left: auto;
   }
 }

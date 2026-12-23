@@ -1,0 +1,36 @@
+{{/*
+  The three-step plan. Shared so every page tells the same story.
+  Keys (optional): alt (bool, lifted background), button (bool, default true).
+*/}}
+{{ $button := true }}
+{{ if isset . "button" }}{{ $button = .button }}{{ end }}
+<section class="section{{ if .alt }} section-alt{{ end }}" id="plan">
+  <div class="container">
+    <div class="section-head section-head-center">
+      <p class="eyebrow">The plan</p>
+      <h2>Three steps to <span>easier work.</span></h2>
+    </div>
+    <ol class="plan">
+      <li>
+        <span class="plan-number" aria-hidden="true">1</span>
+        <h3>Tell us what's not working</h3>
+        <p>Send us a note about the work that feels harder than it should. You don't need a polished brief.</p>
+      </li>
+      <li>
+        <span class="plan-number" aria-hidden="true">2</span>
+        <h3>Agree on a clear plan</h3>
+        <p>We learn how your process really works, then shape a practical solution with you.</p>
+      </li>
+      <li>
+        <span class="plan-number" aria-hidden="true">3</span>
+        <h3>Get back to your real work</h3>
+        <p>We build your application, launch it, and look after it while your team gets on with the job.</p>
+      </li>
+    </ol>
+    {{ if $button }}
+    <div class="actions actions-center">
+      <a class="button button-primary" href="{{ "/contact/" | relURL }}">Start your project</a>
+    </div>
+    {{ end }}
+  </div>
+</section>
